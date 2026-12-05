@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Novato" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#1F3864</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#F28C28</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:windowBackground">#F5F7FB</item>
+        <item name="android:statusBarColor">#1F3864</item>
+        <item name="android:textColorPrimary">#1B1B1F</item>
+    </style>
+
+    <style name="Theme.Novato" parent="Base.Theme.Novato" />
+</resources>

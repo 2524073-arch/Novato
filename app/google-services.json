@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "855567947315",
+    "project_id": "novato-1604a",
+    "storage_bucket": "novato-1604a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855567947315:android:3e12e5dd64f630c76f3546",
+        "android_client_info": {
+          "package_name": "com.example.novato"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPf6w94BDML10Hdbk5fKo_XsafOzdySCc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
